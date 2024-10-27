@@ -1,7 +1,7 @@
 # secOS Wiki
 
 ## Installation
-Download from [https://sec-os.com](https://sec-os.com)
+Download .iso/.ova format from [https://sec-os.com](https://sec-os.com)
 
 ## Core Stack
 - **Window Manager**: AwesomeWM with custom theme and configuration
