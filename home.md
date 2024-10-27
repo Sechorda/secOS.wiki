@@ -19,7 +19,7 @@ Download .iso/.ova format from [https://sec-os.com](https://sec-os.com)
 Reconnaissance automation framework that integrates multiple tools for target enumeration.
 
 ```
-recon.py <domain> [-full] [-aws]
+~ λ recon <domain> [-full] [-aws]
 
 Arguments:
   domain        Target domain to scan
@@ -58,7 +58,7 @@ Results are organized in the Obsidian vault:
 Interactive AWS infrastructure management tool launched via:
 
 ```
-infra.py
+~ λ infra
 ```
 
 Provides a menu-driven interface for:
