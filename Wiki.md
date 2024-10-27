@@ -4,6 +4,7 @@
 Download .iso/.ova format from [https://sec-os.com](https://sec-os.com)
 
 ## Core Stack
+- **Base System**: Debian-based Linux distribution using apt package manager
 - **Window Manager**: AwesomeWM with custom theme and configuration
 - **Compositor**: Picom
 - **Terminal**: Kitty
