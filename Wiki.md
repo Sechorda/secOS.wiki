@@ -26,22 +26,32 @@ Arguments:
   -aws          Use Fireprox for scanning (requires configured AWS credentials)
 ```
 
-The -aws flag utilizes Fireprox to create an HTTP API Gateway that acts as a proxy tunnel, providing pseudo-infinite IP addresses for scanning. Requires aws-configure with valid AWS identity/profile.
+`-aws` - utilizes Fireprox to create an HTTP API Gateway that acts as a proxy tunnel, providing pseudo-infinite IP addresses for scanning. Requires aws-configure with valid AWS identity/profile.
 
-JSluice is used during scanning to parse JavaScript files for secrets and potentially insecure implementations.
+`Knockpy/Amass` - Subdomain enumeration later passed to upstream tools.
 
-Results are organized in the Obsidian vault under domain-specific folders:
-- overview.md: Main findings including
+`JSluice` - used during scanning to parse JavaScript files passed from `gospider` for secrets and potentially insecure implementations.
+
+`DNSReaper` - Scans for potential subdomain takeover from domains supplied from `Knockpy/Amass`
+
+`Wafw00f` - Scans for WAF implementation and any anomalies (endpoints with no WAF / different WAF than apex domain)
+
+`Cloudbrute` - Scans for exposed cloud resources (S3 buckets, Azure storage...)
+
+`FFUF` - Used for directory brute-forcing/enumeration
+
+`Arjun` - Attempts to find API parameters on any Endpoint discovered downstream that appears to be an API
+
+`Corsy` - Scans for CORS implementation misconfigurations for downstream endpoints.
+
+Results are organized in the Obsidian vault:
+- `overview.md`: Main findings including
   - WAF detections
   - Subdomain takeover opportunities
   - CORS misconfigurations
   - TXT records
   - Complete subdomain table with IP/HTTP status
-- Arjun/: API endpoint parameter discovery
-- CloudBrute/: Cloud infrastructure findings
-- FFUF/: Content discovery results
-- Gospider/: Crawled endpoints and JavaScript files
-- JSluice/: Extracted secrets and endpoints from JS files
+- Raw scan data can be found in the tool's file (No file means no output was generated)
 
 ### Infra
 Interactive AWS infrastructure management tool launched via:
@@ -53,7 +63,5 @@ infra.py
 Provides a menu-driven interface for:
 - EC2 instance management (list, start, stop)
 - Route53 DNS configuration
-- Security group setup
-- AMI selection (Debian 12 or custom)
 
 Requires aws-configure with valid AWS identity/profile for all operations.
