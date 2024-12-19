@@ -3,11 +3,15 @@
 ## Installation
 Download .iso/.ova format from [https://sec-os.com](https://sec-os.com)
 
+Username: mist
+Password: live
+
 ## Core Stack
 - **Base System**: Debian-based Linux distribution using apt package manager
 - **Window Manager**: AwesomeWM with custom theme and configuration
 - **Compositor**: Picom
 - **Terminal**: Kitty
+- **Installer**: Calamares
 - **Browser**: Firefox with security-focused extensions
   - DOMLogger++
   - PwnFox
