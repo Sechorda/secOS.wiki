@@ -3,8 +3,8 @@
 ## Installation
 Download .iso/.ova format from [https://sec-os.com](https://sec-os.com)
 
-Username: mist
-Password: live
+- Username: mist
+- Password: live
 
 ## Core Stack
 - **Base System**: Debian-based Linux distribution using apt package manager
