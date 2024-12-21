@@ -33,7 +33,7 @@ Arguments:
 
 `-aws` - utilizes Fireprox to create an HTTP API Gateway that acts as a proxy tunnel, providing pseudo-infinite IP addresses for scanning. Requires aws-configure with valid AWS identity/profile.
 
-`Knockpy/Amass` - Subdomain enumeration later passed to upstream tools.
+`BBOT` - Subdomain enumeration later passed to upstream tools.
 
 `JSluice` - used during scanning to parse JavaScript files passed from `gospider` for secrets and potentially insecure implementations.
 
